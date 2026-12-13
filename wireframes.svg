@@ -1,0 +1,283 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="2640" viewBox="0 0 1800 2640" role="img" aria-labelledby="title description">
+  <title id="title">Ruitao Fang photography portfolio — digital wireframes</title>
+  <desc id="description">A layout plan for the Home, Projects, and About pages. Desktop views use multiple columns. Corresponding mobile views stack all main content in one column. Boxes identify photographs, text, navigation, controls, video, and footers.</desc>
+  <defs>
+    <style>
+      text { font-family: Arial, Helvetica, sans-serif; fill: #252525; }
+      .title { font-size: 36px; font-weight: 700; }
+      .subtitle { font-size: 18px; fill: #5b5b5b; }
+      .section { font-size: 21px; font-weight: 700; }
+      .label { font-size: 16px; font-weight: 700; }
+      .small { font-size: 13px; }
+      .tiny { font-size: 11px; }
+      .body { font-size: 15px; }
+      .heading { font-family: Georgia, serif; font-size: 33px; }
+      .subheading { font-family: Georgia, serif; font-size: 25px; }
+      .page { fill: #fff; stroke: #555; stroke-width: 1.6; }
+      .rule { stroke: #a7a7a7; stroke-width: 1; }
+      .placeholder { fill: #f0f0f0; stroke: #aaa; stroke-width: 1; }
+      .cross { stroke: #cecece; stroke-width: 1; }
+      .button { fill: #fff; stroke: #555; stroke-width: 1; }
+      .caption { font-size: 12px; fill: #666; }
+      .line { stroke: #b6b6b6; stroke-width: 5; }
+      .note { font-size: 15px; fill: #5b5b5b; }
+    </style>
+    <g id="desktop-header">
+      <text x="24" y="37" class="small" font-weight="700">RUITAO FANG</text>
+      <text x="252" y="37" class="small">Home</text>
+      <text x="300" y="37" class="small">Projects</text>
+      <text x="363" y="37" class="small">About</text>
+      <rect x="415" y="18" width="94" height="29" rx="2" class="button"/>
+      <text x="462" y="37" text-anchor="middle" class="tiny">Light / dark</text>
+      <line x1="24" x2="509" y1="62" y2="62" class="rule"/>
+    </g>
+    <g id="desktop-footer">
+      <line x1="24" x2="509" y1="0" y2="0" class="rule"/>
+      <text x="24" y="28" class="small">© Ruitao Fang</text>
+      <text x="294" y="28" class="small">Email · Instagram</text>
+      <text x="24" y="51" class="tiny">Photography / New York</text>
+    </g>
+    <g id="mobile-header">
+      <text x="22" y="35" class="small" font-weight="700">RUITAO FANG</text>
+      <text x="22" y="68" class="small">Home</text>
+      <text x="77" y="68" class="small">Projects</text>
+      <text x="149" y="68" class="small">About</text>
+      <rect x="218" y="49" width="89" height="29" rx="2" class="button"/>
+      <text x="262.5" y="68" text-anchor="middle" class="tiny">Light / dark</text>
+      <line x1="22" x2="308" y1="93" y2="93" class="rule"/>
+    </g>
+    <g id="mobile-footer">
+      <line x1="22" x2="308" y1="0" y2="0" class="rule"/>
+      <text x="22" y="28" class="small">© Ruitao Fang</text>
+      <text x="22" y="53" class="small">Email · Instagram</text>
+    </g>
+  </defs>
+  <rect width="1800" height="2640" fill="#f7f7f5"/>
+  <text x="56" y="66" class="title">RUITAO FANG / DIGITAL WIREFRAMES</text>
+  <text x="56" y="101" class="subtitle">Three-page photography portfolio · Text, images, navigation, and interaction placement</text>
+  <text x="56" y="156" class="section">DESKTOP — MULTIPLE COLUMNS</text>
+
+  <!-- Home: desktop -->
+  <g transform="translate(56,210)">
+    <text x="0" y="-19" class="label">01 / HOME · index.html</text>
+    <rect width="533" height="1050" class="page"/>
+    <use href="#desktop-header"/>
+    <text x="24" y="116" class="small">PHOTOGRAPHY</text>
+    <text x="24" y="172" class="heading">Ruitao Fang</text>
+    <text x="24" y="216" class="body">Short introduction:</text>
+    <text x="24" y="240" class="body">photographer from</text>
+    <text x="24" y="264" class="body">Shanghai, based in</text>
+    <text x="24" y="288" class="body">New York.</text>
+    <rect x="24" y="323" width="151" height="38" rx="2" class="button"/>
+    <text x="99.5" y="347" class="small" text-anchor="middle">View projects →</text>
+    <rect x="259" y="101" width="250" height="318" class="placeholder"/>
+    <path d="M259 101L509 419M509 101L259 419" class="cross"/>
+    <rect x="300" y="238" width="168" height="45" fill="#f0f0f0"/>
+    <text x="384" y="256" class="label" text-anchor="middle">Featured photograph</text>
+    <text x="384" y="276" class="caption" text-anchor="middle">Original image</text>
+    <text x="259" y="451" class="caption">Image caption</text>
+    <rect x="402" y="432" width="107" height="31" rx="2" class="button"/>
+    <text x="455.5" y="452" class="small" text-anchor="middle">Next photo →</text>
+    <line x1="24" x2="509" y1="477" y2="477" class="rule"/>
+    <text x="24" y="521" class="subheading">Selected work</text>
+    <rect x="24" y="548" width="232" height="220" class="placeholder"/>
+    <path d="M24 548L256 768M256 548L24 768" class="cross"/>
+    <rect x="69" y="641" width="142" height="34" fill="#f0f0f0"/>
+    <text x="140" y="663" class="body" text-anchor="middle">Street photograph</text>
+    <rect x="277" y="548" width="232" height="220" class="placeholder"/>
+    <path d="M277 548L509 768M509 548L277 768" class="cross"/>
+    <rect x="319" y="641" width="148" height="34" fill="#f0f0f0"/>
+    <text x="393" y="663" class="body" text-anchor="middle">Fashion photograph</text>
+    <text x="24" y="799" class="label">Street →</text>
+    <text x="24" y="823" class="caption">Short project description</text>
+    <text x="277" y="799" class="label">Fashion →</text>
+    <text x="277" y="823" class="caption">Short project description</text>
+    <text x="24" y="891" class="body">Brief statement about observing people and places.</text>
+    <text x="24" y="915" class="small">About / contact link →</text>
+    <use href="#desktop-footer" transform="translate(0,966)"/>
+  </g>
+
+  <!-- Projects: desktop -->
+  <g transform="translate(633,210)">
+    <text x="0" y="-19" class="label">02 / PROJECTS · projects.html</text>
+    <rect width="533" height="1050" class="page"/>
+    <use href="#desktop-header"/>
+    <text x="24" y="121" class="heading">Projects</text>
+    <text x="24" y="152" class="body">Short introduction to selected photographs and film.</text>
+    <text x="24" y="191" class="small">Street ↓</text>
+    <text x="105" y="191" class="small">Fashion ↓</text>
+    <text x="197" y="191" class="small">Film ↓</text>
+    <rect x="359" y="169" width="150" height="34" rx="2" class="button"/>
+    <text x="434" y="190" class="small" text-anchor="middle">Hide / show captions</text>
+    <text x="24" y="249" class="subheading">Street</text>
+    <text x="24" y="276" class="caption">Project description / approach</text>
+    <rect x="24" y="295" width="232" height="155" class="placeholder"/>
+    <path d="M24 295L256 450M256 295L24 450" class="cross"/>
+    <rect x="277" y="295" width="232" height="155" class="placeholder"/>
+    <path d="M277 295L509 450M509 295L277 450" class="cross"/>
+    <text x="140" y="379" class="body" text-anchor="middle">Street photo 1</text>
+    <text x="393" y="379" class="body" text-anchor="middle">Street photo 2</text>
+    <text x="24" y="474" class="caption">Photo caption</text>
+    <text x="277" y="474" class="caption">Photo caption</text>
+    <text x="24" y="496" class="tiny">Repeat grid below: 4 street images in total</text>
+    <text x="24" y="528" class="subheading">Fashion</text>
+    <text x="24" y="555" class="caption">Project description / collaboration</text>
+    <rect x="24" y="574" width="232" height="155" class="placeholder"/>
+    <path d="M24 574L256 729M256 574L24 729" class="cross"/>
+    <rect x="277" y="574" width="232" height="155" class="placeholder"/>
+    <path d="M277 574L509 729M509 574L277 729" class="cross"/>
+    <text x="140" y="658" class="body" text-anchor="middle">Fashion photo 1</text>
+    <text x="393" y="658" class="body" text-anchor="middle">Fashion photo 2</text>
+    <text x="24" y="753" class="caption">Photo caption</text>
+    <text x="277" y="753" class="caption">Photo caption</text>
+    <text x="24" y="775" class="tiny">3 studio images: final image centered on its own row</text>
+    <text x="24" y="808" class="subheading">Short film</text>
+    <text x="24" y="837" class="caption">Silent film</text>
+    <text x="24" y="859" class="caption">Brief visual description</text>
+    <rect x="259" y="786" width="250" height="141" fill="#e4e4e4" stroke="#aaa"/>
+    <text x="384" y="847" class="body" text-anchor="middle">Video / poster image</text>
+    <rect x="269" y="894" width="230" height="23" fill="#fff" stroke="#aaa"/>
+    <text x="280" y="910" class="tiny">▶</text>
+    <line x1="302" x2="467" y1="906" y2="906" class="rule"/>
+    <text x="480" y="910" class="tiny">↗</text>
+    <text x="24" y="933" class="small">Back to top ↑</text>
+    <use href="#desktop-footer" transform="translate(0,966)"/>
+  </g>
+
+  <!-- About: desktop -->
+  <g transform="translate(1210,210)">
+    <text x="0" y="-19" class="label">03 / ABOUT · about.html</text>
+    <rect width="533" height="1050" class="page"/>
+    <use href="#desktop-header"/>
+    <text x="24" y="125" class="heading">About</text>
+    <rect x="24" y="166" width="232" height="325" class="placeholder"/>
+    <path d="M24 166L256 491M256 166L24 491" class="cross"/>
+    <rect x="51" y="310" width="178" height="37" fill="#f0f0f0"/>
+    <text x="140" y="334" class="body" text-anchor="middle">Selected original image</text>
+    <text x="277" y="191" class="subheading">Ruitao Fang</text>
+    <text x="277" y="230" class="body">Bio paragraph:</text>
+    <text x="277" y="255" class="body">Shanghai / New York</text>
+    <text x="277" y="280" class="body">Photography student</text>
+    <text x="277" y="305" class="body">NYU Tisch</text>
+    <text x="277" y="350" class="body">Practice paragraph:</text>
+    <text x="277" y="375" class="body">interests, subjects,</text>
+    <text x="277" y="400" class="body">and ways of working.</text>
+    <line x1="277" x2="498" y1="429" y2="429" class="line"/>
+    <line x1="277" x2="482" y1="452" y2="452" class="line"/>
+    <text x="24" y="516" class="caption">Image caption</text>
+    <line x1="24" x2="509" y1="571" y2="571" class="rule"/>
+    <text x="24" y="622" class="subheading">Get in touch</text>
+    <text x="277" y="622" class="body">rf3000@nyu.edu →</text>
+    <text x="277" y="659" class="body">Instagram / @jfartac →</text>
+    <text x="24" y="708" class="body">Short invitation for questions or collaborations.</text>
+    <line x1="24" x2="509" y1="766" y2="766" class="rule"/>
+    <text x="24" y="814" class="subheading">More work</text>
+    <text x="277" y="813" class="body">View projects →</text>
+    <text x="24" y="875" class="caption">Content / image credits, when applicable</text>
+    <use href="#desktop-footer" transform="translate(0,966)"/>
+  </g>
+
+  <text x="56" y="1336" class="section">MOBILE — ONE COLUMN</text>
+  <text x="56" y="1370" class="note">Same content and navigation. Hero, project images, biography, and contact details stack vertically.</text>
+
+  <!-- Home: mobile -->
+  <g transform="translate(155,1445)">
+    <text x="0" y="-20" class="label">HOME</text>
+    <rect width="330" height="1060" class="page"/>
+    <use href="#mobile-header"/>
+    <text x="22" y="132" class="small">PHOTOGRAPHY</text>
+    <text x="22" y="179" class="heading">Ruitao Fang</text>
+    <text x="22" y="212" class="body">Short introduction paragraph</text>
+    <text x="22" y="236" class="body">Shanghai / New York</text>
+    <rect x="22" y="258" width="151" height="35" rx="2" class="button"/>
+    <text x="97.5" y="280" class="small" text-anchor="middle">View projects →</text>
+    <rect x="22" y="317" width="286" height="224" class="placeholder"/>
+    <path d="M22 317L308 541M308 317L22 541" class="cross"/>
+    <text x="165" y="435" class="body" text-anchor="middle">Featured photograph</text>
+    <text x="22" y="565" class="caption">Image caption</text>
+    <rect x="201" y="546" width="107" height="31" rx="2" class="button"/>
+    <text x="254.5" y="566" class="small" text-anchor="middle">Next photo →</text>
+    <text x="22" y="605" class="subheading">Selected work</text>
+    <rect x="22" y="626" width="286" height="113" class="placeholder"/>
+    <path d="M22 626L308 739M308 626L22 739" class="cross"/>
+    <text x="165" y="688" class="body" text-anchor="middle">Street photograph</text>
+    <text x="22" y="761" class="label">Street →</text>
+    <text x="22" y="782" class="caption">Short project description</text>
+    <rect x="22" y="802" width="286" height="113" class="placeholder"/>
+    <path d="M22 802L308 915M308 802L22 915" class="cross"/>
+    <text x="165" y="864" class="body" text-anchor="middle">Fashion photograph</text>
+    <text x="22" y="937" class="label">Fashion →</text>
+    <text x="22" y="958" class="caption">Short project description / About link</text>
+    <use href="#mobile-footer" transform="translate(0,986)"/>
+  </g>
+
+  <!-- Projects: mobile -->
+  <g transform="translate(733,1445)">
+    <text x="0" y="-20" class="label">PROJECTS</text>
+    <rect width="330" height="1060" class="page"/>
+    <use href="#mobile-header"/>
+    <text x="22" y="139" class="heading">Projects</text>
+    <text x="22" y="170" class="body">Short introduction paragraph</text>
+    <text x="22" y="201" class="small">Street ↓ · Fashion ↓ · Film ↓</text>
+    <rect x="22" y="220" width="150" height="34" rx="2" class="button"/>
+    <text x="97" y="241" class="small" text-anchor="middle">Hide / show captions</text>
+    <text x="22" y="295" class="subheading">Street</text>
+    <text x="22" y="320" class="caption">Project description</text>
+    <rect x="22" y="338" width="286" height="94" class="placeholder"/>
+    <path d="M22 338L308 432M308 338L22 432" class="cross"/>
+    <text x="165" y="390" class="body" text-anchor="middle">Street photo 1</text>
+    <text x="22" y="450" class="caption">Caption</text>
+    <rect x="22" y="466" width="286" height="94" class="placeholder"/>
+    <path d="M22 466L308 560M308 466L22 560" class="cross"/>
+    <text x="165" y="518" class="body" text-anchor="middle">Street photo 2</text>
+    <text x="22" y="578" class="caption">Caption · repeat for 4 street images</text>
+    <text x="22" y="618" class="subheading">Fashion</text>
+    <text x="22" y="641" class="caption">Project description</text>
+    <rect x="22" y="659" width="286" height="63" class="placeholder"/>
+    <text x="165" y="696" class="body" text-anchor="middle">Fashion photo 1 + caption</text>
+    <rect x="22" y="736" width="286" height="63" class="placeholder"/>
+    <text x="165" y="765" class="body" text-anchor="middle">Fashion photo 2 + caption</text>
+    <text x="165" y="785" class="tiny" text-anchor="middle">Repeat below for 3 studio images in total</text>
+    <text x="22" y="837" class="subheading">Short film</text>
+    <text x="22" y="860" class="caption">Silent film / visual description</text>
+    <rect x="22" y="878" width="286" height="66" fill="#e4e4e4" stroke="#aaa"/>
+    <text x="165" y="904" class="body" text-anchor="middle">Video / poster image</text>
+    <rect x="31" y="920" width="268" height="17" fill="#fff" stroke="#aaa"/>
+    <text x="40" y="932" class="tiny">▶</text>
+    <line x1="60" x2="281" y1="929" y2="929" class="rule"/>
+    <text x="22" y="971" class="small">Back to top ↑</text>
+    <use href="#mobile-footer" transform="translate(0,986)"/>
+  </g>
+
+  <!-- About: mobile -->
+  <g transform="translate(1310,1445)">
+    <text x="0" y="-20" class="label">ABOUT</text>
+    <rect width="330" height="1060" class="page"/>
+    <use href="#mobile-header"/>
+    <text x="22" y="142" class="heading">About</text>
+    <rect x="22" y="169" width="286" height="292" class="placeholder"/>
+    <path d="M22 169L308 461M308 169L22 461" class="cross"/>
+    <rect x="71" y="296" width="188" height="38" fill="#f0f0f0"/>
+    <text x="165" y="321" class="body" text-anchor="middle">Selected original image</text>
+    <text x="22" y="484" class="caption">Image caption</text>
+    <text x="22" y="531" class="subheading">Ruitao Fang</text>
+    <text x="22" y="564" class="body">Bio paragraph:</text>
+    <text x="22" y="589" class="body">Shanghai / New York</text>
+    <text x="22" y="614" class="body">Photography student / NYU Tisch</text>
+    <text x="22" y="657" class="body">Practice paragraph:</text>
+    <text x="22" y="682" class="body">interests and ways of working.</text>
+    <line x1="22" x2="298" y1="711" y2="711" class="line"/>
+    <line x1="22" x2="279" y1="734" y2="734" class="line"/>
+    <text x="22" y="784" class="subheading">Get in touch</text>
+    <text x="22" y="817" class="body">rf3000@nyu.edu →</text>
+    <text x="22" y="848" class="body">Instagram / @jfartac →</text>
+    <text x="22" y="891" class="caption">Short invitation for collaborations</text>
+    <text x="22" y="930" class="body">View projects →</text>
+    <text x="22" y="960" class="caption">Credits, when applicable</text>
+    <use href="#mobile-footer" transform="translate(0,986)"/>
+  </g>
+
+  <line x1="56" x2="1743" y1="2552" y2="2552" class="rule"/>
+  <text x="56" y="2586" class="note">Layout plan only. Image boxes preserve placement, not final image proportions. Longer content expands vertically.</text>
+  <text x="56" y="2614" class="note">Interactions: page navigation · section anchors · next photo · light/dark theme · photo captions · native video controls</text>
+</svg>
