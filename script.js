@@ -41,8 +41,8 @@ let photoIndex = 0;
 function nextPhoto() {
   photoIndex = (photoIndex + 1) % photographs.length;
   const photo = photographs[photoIndex];
-  featuredPhoto.srcset = `images/${photo.file}.jpg 1x, images/${photo.file}@2x.jpg 2x`;
-  featuredPhoto.src = `images/${photo.file}.jpg`;
+  featuredPhoto.srcset = `${photo.file}.jpg 1x, ${photo.file}@2x.jpg 2x`;
+  featuredPhoto.src = `${photo.file}.jpg`;
   featuredPhoto.alt = photo.alt;
   featuredCaption.textContent = photo.caption;
 }
